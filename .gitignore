@@ -1,0 +1,54 @@
+# OS / archive noise
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Local backup/archive area. This also contains local app binaries.
+back/
+apps
+reports
+
+# Provided challenge artifacts
+# The PDF is marked confidential and the app binaries are third-party assets.
+*.apk
+*.ipa
+*.app/
+Runner.app/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Test reports and runtime artifacts
+reports/*
+!reports/.gitkeep
+allure-results/
+allure-report/
+screenshots/
+videos/
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Codex/local agent workspace
+.agents/
+.codex/
+.workbuddy
