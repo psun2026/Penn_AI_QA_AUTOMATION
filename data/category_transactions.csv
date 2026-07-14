@@ -1,0 +1,2 @@
+case_id,category_type,transaction_type,amount,category,note,expected_category_values,expected_transaction_values
+automation_food_expense,expense,expense,5.00,Automation Food,BDD test,Automation Food,5.00|Automation Food|BDD test
