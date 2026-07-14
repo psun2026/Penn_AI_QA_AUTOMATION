@@ -1,0 +1,3 @@
+case_id,transaction_type,amount,category,note,expected_transaction_values,expected_monthly_total,expected_validation_messages
+valid_expense,expense,12.50,Food,Lunch,12.50|Food|Lunch,12.50,
+missing_amount,expense,,,No amount test,,,Please enter an amount|Please enter a valid amount greater than 0
